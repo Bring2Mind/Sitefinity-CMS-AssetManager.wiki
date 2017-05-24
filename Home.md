@@ -1,4 +1,5 @@
-<h2>Bring<sup>2</sup>Mind CMS AssetManager <span>A Progress Sitefinity CMS Asset Extensibility Framework</span></h2>
+<h2>Bring<sup>2</sup>Mind CMS AssetManager</h2> 
+<h3><i>A Progress Sitefinity CMS Asset Extensibility Framework</i></h3>
 <h4>The Bring2Mind CMS AssetManager is a Asset Management framework for integration of JQuery/Css/Media assets into Progress Sitefinity CMS. All required assets may be configured to support any JQuery Mobile Responsive Framework. In the asset repository we store all asset proiperties for all JQuery, CSS and other dynamic resources required for building dynamic responsive websites.</h4>
 <p>It does not matter if your assets are local files, embedded resources or sourced from a CDN provider. We define up to four preferred sourcing locations per asset in the repository. We then glue them all together in a solid Client Asset Bag system, supporting great control over configurations and change management when upgrades and/or corrections in your asset code need to be applied.</p>
 <p>Developed using C# and continous testing, with total control of your assets in mind, including the highest performance requirements where our bundling and compression engine is seamlessly integrated with server side and client side caching mechanisms.</p>
